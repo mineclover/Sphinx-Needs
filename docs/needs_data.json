@@ -1,0 +1,24 @@
+{
+  "current_version": "1.0",
+  "project": "External Needs Project",
+  "versions": {
+    "1.0": {
+      "needs": {
+        "EXT_REQ_001": {
+          "id": "EXT_REQ_001",
+          "type": "req",
+          "title": "외부 요구사항 1",
+          "status": "new",
+          "content": "이것은 외부 파일에서 정의된 첫 번째 요구사항입니다."
+        },
+        "EXT_SPEC_001": {
+          "id": "EXT_SPEC_001",
+          "type": "spec",
+          "title": "외부 사양 1",
+          "status": "open",
+          "content": "이것은 외부 파일에서 정의된 첫 번째 사양입니다."
+        }
+      }
+    }
+  }
+}

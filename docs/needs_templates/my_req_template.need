@@ -1,0 +1,3 @@
+{% for need in needs %}
+- **{{need.id}}**: {{need.title}} (상태: {{need.status}})
+{% endfor %}
