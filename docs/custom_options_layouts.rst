@@ -10,6 +10,5 @@
    :id: CUST_001
    :priority: High
    :status: in_progress
-   :layout: my_layout
 
-   이것은 사용자 정의 ``priority`` 옵션과 ``my_layout`` 을 사용하여 표시되는 need입니다.
+   이것은 사용자 정의 ``priority`` 옵션과 ``my_layout`` 을 사용하여 표시되는 need입니다。

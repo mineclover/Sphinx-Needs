@@ -26,6 +26,7 @@ documentation for details.
    needreport_config_examples
    external_needs
    custom_options_layouts
+   include_examples
    scenarios/user_scenarios
 
 .. req:: 첫 번째 요구사항

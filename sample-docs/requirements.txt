@@ -1,0 +1,6 @@
+sphinx
+sphinx-needs
+sphinxcontrib-plantuml
+sphinx-design
+sphinx-copybutton
+sphinxcontrib-programoutput

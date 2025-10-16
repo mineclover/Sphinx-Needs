@@ -72,13 +72,4 @@ needs_extra_options = ["start_date", "end_date", "priority", "duration"]
 
 # 사용자 정의 레이아웃 정의
 needs_layouts = {
-    "my_layout": {
-        "grid": "complex", # CSS 그리드 값 대신 지원되는 레이아웃 이름 사용
-        "layout": {
-            "head": "{type_name} {title} ({id})",
-            "meta": "Status: {status} | Priority: {priority} | Links: {links}",
-            "content": "{content}"
-        },
-        "style": "custom-need-layout" # 사용자 정의 CSS 클래스 추가
-    }
 }
